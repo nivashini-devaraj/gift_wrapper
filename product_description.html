@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Package</title>
+    <!--Font-Family: Onset-->
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--Responsive navbar-->   
+    <nav class="navbar navbar-expand-lg nav-background">
+        <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="">
+            <img src="images/logo.png" class="me-2" alt="Logo" style="height: 100px;">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+         <div id="searchbar">
+                <input type="search" class="form-control search-input" placeholder="Search Products">
+                <p class="text-center">Frequently Search : Premium Package , Mid Range Package</p>
+        </div>
+        <div class="collapse navbar-collapse" id="navbarNav">  
+            <ul class="navbar-nav w-100" id="Nav">
+                <li class="nav-item flex-fill text-center"><a class="nav-link active" href="index.html">Home</a></li>            
+                <li class="nav-item flex-fill text-center"><a class="nav-link" href="giftwrappers.html">Gift Wrappers</a></li>            
+                <li class="nav-item flex-fill text-center"><a class="nav-link" href="custompackage.html">Custom Package</a></li>
+                <li class="nav-item flex-fill text-center"><a class="nav-link " href="about.html">About Us</a></li>
+                <li class="nav-item flex-fill text-center"><a class="nav-link" href="contact.html">Contact Us</a></li>
+
+            </ul>
+
+            <div class="d-flex align-items-center ms-lg-3 gap-4">
+            <a class="nav-link nav-bar" ><img src="images/magnifier.png" alt="Search" id="searchimage"></a>         
+           
+            <a class="nav-link" href="cart.html"><img src="images/cart.png" alt="Cart"></a>
+           
+            <a class="nav-link" href="login.html"><img src="images/user.png" alt="User"></a>
+            </div>
+        </div>
+        </div>
+        
+    </nav>
+   
+
+    <div class="product-details-wrapper">
+        <div class="product-images">
+            <div>
+                <img src="images/kraft_mailer_box.jpg" alt="product" class="product-main-image">
+            </div>
+            <div class="related-images">
+                <img src="images/rel-img.png" alt="Related Product">
+                <img src="images/rel-img1.png" alt="Related Product">
+                <img src="images/rel-img2.png" alt="Related Product">
+                <img src="images/rel-img3.png" alt="Related Product">
+            </div>
+        </div>
+        <div class="product-details-div">
+            <h2>Sleeved Mailer Box</h2>
+            <h4>Custom sleeve boxes available in white and kraft with 
+                fully customisable sleeves. Elegant and affordable branding.</h4>
+            <div class="dropdown-div">
+                <label for="size">Size (External)</label>
+                 <div class="dropdown" name="size">
+                    <button class="btn dropdown-btn dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown">
+                    Size
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li>
+                            FS23 (9.2 * 9.2 * 5/5.8 cm )
+                        </li>                
+                    </ul>
+                </div>
+            </div>
+            <div class="dropdown-div">
+                <label for="quantity">Quantity</label>
+                <div class="dropdown" name="quantity">
+                    <button class="btn dropdown-btn dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown">
+                    Select Quantity
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a class="quantity-dropdown" href="#">
+                            <div>30</div>
+                                <div class="d-flex gap-3">
+                                    <span class="greytext">Rs.35/per pics</span>
+                                    <div>Rs.1050</div>
+                                </div>
+                            </a>
+                        </li>                
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="material-div">
+                <h4>Material Color</h4>
+                <div class="button-wrapper">
+                    <button type="button" class="white-btn">White</button>
+                    <button type="button" class="white-btn">Kraft</button>
+                </div>
+            </div>
+
+            <div class="material-div">
+                <h4>Sleeves</h4>
+                <div class="button-wrapper">
+                    <button type="button" class="white-btn">Sleeve Kraft</button>
+                    <button type="button" class="white-btn">Sleeve White</button>
+                    <button type="button" class="white-btn">Sleeve Eco White</button>
+                </div>
+            </div>
+
+             <div class="material-div">
+                <h4>Sleeves</h4>
+                <div class="button-wrapper">
+                    <img src="images/des1.png" alt="Style 1">
+                    <img src="images/des2.png" alt="Style 2">
+                    <img src="images/des3.png" alt="Style 3">
+                    <img src="images/des4.png" alt="Style 4">
+                </div>
+            </div>
+
+            <a href="design.html" role="button" class="add-to-cart-btn button-width">Customized Design</a>
+            <a href="cart.html" role="button" class="add-to-cart-btn button-width">Add to Cart</a>
+            
+            
+        </div>
+    </div>
+
+      <footer>
+        <div class="footer-grid">
+            <div class="footer-flex">
+                <img src="images/logo.png" alt="Logo">
+            </div>
+        
+        <div class="footer-flex">           
+            <a href="index.html">Home</a>
+            <a href="giftwrappers.html">Gift Wrapping</a>
+            <a href="custompackage.html">Custom Package</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-flex">          
+            <a href="">Terms Of Service</a>
+            <a href="">Privacy Policy</a>
+            <a href="">Return Policy</a>
+            <a href="">FAQs</a>
+            <a href="">Help</a>
+        </div>
+        <div class="footer-flex">
+            <h4>Find Store</h4>
+            <a href="">Chennai</a>
+            <a href="">Pune</a>
+            <a href="">Bangalore</a>
+            <a href="">New Delhi</a>
+            <a href="">Gurgeon</a>
+        </div>
+        <div class="footer-flex">
+            <h4>Contact:</h4>
+            <p>6, M G R Street, OMR Road,</p>
+            <p>ABC Complex,</p>
+            <p>Chennai-26</p>
+            <a href="">+91 9876543210</a>
+            <a href="">liaspackage@gmail.com</a>
+            <h4>Get it Touch</h4>
+            <div class="social-flex">
+                <a href="https://web.whatsapp.com/" target="_blank" ><img src="images/whatsapp.png" alt="Whatsapp"></a>
+                <a href="https://www.youtube.com/" target="_blank" ><img src="images/yt.png" alt="Youtube"></a>
+                <a href="https://www.instagram.com/" target="_blank" ><img src="images/insta.png" alt="Instagram"></a>
+                <a href="https://www.facebook.com/" target="_blank"><img src="images/fb.png" alt="Meta"></a>
+              
+            </div>                
+        </div>
+        </div> 
+    </footer>
+
+
+     <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
